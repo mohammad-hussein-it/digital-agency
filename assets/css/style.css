@@ -1,0 +1,209 @@
+*{
+    font-family: "Inter", sans-serif !important;
+}
+.glow{
+    position: absolute !important;
+    width: 449px !important;
+    height: 449px !important;
+    top: -207px !important;
+    left: -207px !important;
+    background-color:#8EADD53D !important;
+    border-radius: 50% !important;
+    filter: blur(50px) !important;
+    z-index: -1 !important;
+}
+.width-h1-hero{
+    width: 80% !important;
+}
+.hero{
+    .font-size{
+        font-size: 40px !important;
+    }
+    .color-button{
+        background-color: #8EADD5 !important;
+        border: none !important;
+    }
+}
+.companies-section{
+    .color-text{
+        color:#667085 !important ;
+    }
+    .background-color{
+        background:#F6F6F6 !important ;
+    }
+}
+.branding-section,.custome-section {
+    .fs-32{
+        font-size: 32px !important;
+    }
+    .style-text{
+        font-size: 14px !important;
+        color: #272D38 !important;
+    }
+}
+.testimonial-section{
+    .style-text{
+        font-size: 12px !important;
+        color: #272D38 !important;
+    }
+    .fs-32{
+        max-width: 435px !important;
+        font-size: 32px !important;
+    }
+    .background{
+        background: #DEDCDB80 !important;
+    }
+    .text-avatar{
+        font-size: 14px !important;
+        padding-bottom: 32px !important;
+    }
+    .fs-18{
+        font-size: 18px !important;
+    }
+    .fs-14{
+        font-size: 14px !important;
+    }
+    .color-text{
+        color: #272D38 !important;
+    }
+    .position{
+        position: static !important;
+        margin-top: 20px !important;
+    }
+    .slider-dots{
+        width: 10px !important;
+        height: 10px !important;
+        margin: 0 !important; 
+        border: 3px solid #8EADD5 !important;
+        border-radius: 50% !important;
+    }
+    .slider-dots:active,.slider-dots:focus{
+        background-color : #8EADD5 !important;
+        width: 15px !important;
+        height: 15px !important;
+    }
+    }
+    .contact-section{
+        .background-contact{
+            background-color: #F6F6F6 !important;
+            padding: 56px 35px 48px !important;
+        }
+        .fs-32{
+            max-width: 309px !important;
+            font-size: 32px !important;
+        }
+        .style-text{
+            padding: 32px 0 48px !important;
+            color: #272D38 !important;
+        }
+        .color-button{
+            background-color: #8EADD5 !important;
+            border: none !important;
+        }
+    }
+    .footer{
+        background-color:#F6F6F6 !important;
+        margin-top: 32px !important;
+        .padding{
+            padding: 104px 0 92px !important;
+        }
+        .fs-18{
+            font-size: 18px !important;
+        }
+        .gap-72{
+            gap: 72px !important;
+        }
+        .gap-32{
+            gap: 32px !important;
+        }
+        .style-text{
+            max-width: 230px !important;
+        }
+        .bg-text{
+            color: #272D38 !important;
+        }
+        .fs-13{
+            font-size: 13px !important;
+        }
+    }
+
+@media(min-width:992px){
+    .glow{
+    position: absolute !important;
+    width: 679px !important;
+    height: 679px !important;
+    top: -324px !important;
+    left: -221px !important;
+    filter: blur(100px) !important;
+}
+    .logo-uppercase{
+        text-transform: uppercase !important;
+    }
+    .hero{
+    .font-size{
+        font-size: 64px !important;
+    }
+    .width-75{
+        width: 75% !important;
+    }
+    }
+    .companies-section{
+        .logos-container{
+            width:60% !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+    } 
+    }
+    .branding-section,.custome-section {
+    .fs-32{
+        font-size: 48px !important;
+        text-align: start !important;
+        max-width: 425px !important;
+    }
+    .style-text{
+        font-size: 16px !important;
+        text-align: start !important;
+        max-width: 392px !important;
+    }
+    }
+    .testimonial-section{
+    .style-text{
+        font-size: 16px !important;
+    }
+    .fs-32{
+        font-size: 48px !important;
+    }
+    .carousel-item{
+        max-width:345px  !important;
+    }
+    .mt-38{
+        margin-top: 38px !important;
+    }
+    }
+    .contact-section{
+        .background-contact{
+            padding:0!important;
+        }
+        .container-box {
+            max-width: 1065px;
+        }
+        .contact-box{
+            max-width: 901px !important;
+            gap: 90px;
+        }
+        .fs-32{
+            max-width: 361px !important;
+            font-size: 48px !important;
+        }
+    }
+    .footer{
+        .width{
+            max-width: 1074px !important;
+        }
+        
+        .gap-72{
+            gap: 0;
+            justify-content: space-between;
+        }
+    }
+}   
